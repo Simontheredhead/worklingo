@@ -8,6 +8,7 @@ Sprachlern-App im Duolingo-Stil (Deutsch als Ausgangssprache), als reine statisc
 - **Spanisch** (A1–A2): Alltag, Essen, Reisen, Arbeit, Vergangenheit und Zukunft
 - **Französisch** (A1, für Marokko): Begrüßen und Zahlen, Hotel, Handy und Zoll, Markt und Restaurant, Taxi, Bahn und Notfall (12 Lektionen, mit echten Piper-Stimmen)
 - **Darija** (A1, Marokko): Begrüßen und Vorstellen, Zahlen und Dirham, Souk und Feilschen, Café und Restaurant, Taxi, Unterkunft und Notfall (12 Lektionen, Umschrift plus arabische Schrift)
+- **Deutsch für Französischsprachige** (A1): 16 Lektionen, Oberfläche und Erklärungen auf Französisch, Browser-Stimme; direkter Link mit `?course=de`
 
 Übungstypen: Multiple Choice, Lückentext, Satzbau, Paare, Tippen, Fehlerkorrektur, Hörverstehen, Aussprache (Mikrofon).
 Dazu: XP, Streak, Herzen, Kapitel-Tests, Trainingsmodus, Soundeffekte und ein **Übersetzer mit Spracheingabe** (Deutsch ⇄ Englisch ⇄ Spanisch).
@@ -33,6 +34,7 @@ Die App ist als PWA installierbar (nur über HTTPS bzw. localhost).
 | `content-es.js` | Kurs Spanisch |
 | `content-fr.js` | Kurs Französisch für Marokko |
 | `content-ma.js` | Kurs Darija (marokkanisches Arabisch) |
+| `content-de.js` | Kurs Deutsch (A1, für Französischsprachige) |
 | `sw.js`, `sw-register.js`, `manifest.webmanifest`, `icon*` | Offline-Cache und Installation (PWA) |
 | `tts.js`, `voice/` | Sprachausgabe mit Piper-Stimmen (siehe unten) |
 | `Dockerfile`, `docker-compose.yml`, `docker/`, `deploy/` | Betrieb auf dem Server (siehe unten) |
